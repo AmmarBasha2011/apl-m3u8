@@ -1,0 +1,20 @@
+{
+  "name": "m3u8",
+  "package": "m3u8",
+  "version": "1.0.0",
+  "title": "مكتبة m3u8 — مكتبة m3u8 للغة APL للغة APL",
+  "description": "مكتبة m3u8 للغة APL. كلمات عربية للغة APL تلف حزمة m3u8.",
+  "entry": "m3u8_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "m3u8"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "m3u8"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-m3u8"
+}
